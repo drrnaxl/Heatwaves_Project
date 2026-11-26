@@ -17,7 +17,7 @@ This project examines how summer heatwave patterns vary across British Columbia 
    cd Heatwaves_Project
    ```
 
-2. Get the project data from [GitHub Releases](https://github.com/drrnaxl/Heatwaves_Project/releases). Extract the downloads as needed and place the two inputs at `data/bc_cpc_tmax.nc` and `data/roni.csv`.
+2. Before running the notebook, make sure data/bc_cpc_tmax.nc and data/roni.csv are in the project’s data/ folder.
 3. Install the dependencies in your notebook's Python environment.
 
    ```bash
